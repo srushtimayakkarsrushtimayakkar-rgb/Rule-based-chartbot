@@ -132,9 +132,9 @@ Chatbot Closed Successfully.
 
 ## 👨‍💻 Author
 
-**Tejaswhi K Y**
+**Srusti M S**
 
-Electronics & Communication Engineering Student
+ECE Student
 
 ---
 
